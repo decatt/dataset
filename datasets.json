@@ -1,0 +1,271 @@
+{
+  "bd40f388-8323-410f-9d3a-ed958764d420": {
+    "id": "bd40f388-8323-410f-9d3a-ed958764d420",
+    "address": "/data/imagenet/ILSVRC2012/train",
+    "database_name": "ImageNet-1K",
+    "terminal_type": "camera",
+    "feature_tag": "cls, top-1, top-5",
+    "gps": {
+      "lat": 0.0,
+      "lon": 0.0,
+      "alt": 0.0
+    },
+    "srs_period": "2009-2012",
+    "aging_factor": 0.81,
+    "presinr": 34.2,
+    "data_shape": {
+      "H": 224,
+      "W": 224,
+      "C": 3,
+      "N": 1281167
+    },
+    "split": "train",
+    "license": "custom (non-commercial)",
+    "num_classes": 1000,
+    "annotation_fmt": "ImageFolder",
+    "created_at": "2026-02-22T14:06:11+00:00",
+    "updated_at": "2026-02-22T14:06:11+00:00",
+    "tags": [
+      "benchmark",
+      "large-scale",
+      "classification"
+    ],
+    "notes": "Updated aging factor after re-evaluation."
+  },
+  "0ee8e0fa-ed81-4a9b-ba54-3e227ce3bf97": {
+    "id": "0ee8e0fa-ed81-4a9b-ba54-3e227ce3bf97",
+    "address": "/data/coco/2017/train2017",
+    "database_name": "MS-COCO 2017",
+    "terminal_type": "camera",
+    "feature_tag": "det, seg, kpt, cap",
+    "gps": {
+      "lat": 0.0,
+      "lon": 0.0,
+      "alt": 0.0
+    },
+    "srs_period": "2014-2017",
+    "aging_factor": 0.88,
+    "presinr": 31.7,
+    "data_shape": {
+      "H": -1,
+      "W": -1,
+      "C": 3,
+      "N": 118287
+    },
+    "split": "train",
+    "license": "CC-BY-4.0",
+    "num_classes": 80,
+    "annotation_fmt": "COCO",
+    "created_at": "2026-02-22T14:06:11+00:00",
+    "updated_at": "2026-02-22T14:06:11+00:00",
+    "tags": [
+      "benchmark",
+      "detection",
+      "segmentation",
+      "keypoint"
+    ],
+    "notes": "80 object categories; bounding boxes + instance masks + keypoints."
+  },
+  "60d460da-b5b0-4353-bba0-2791420df3fe": {
+    "id": "60d460da-b5b0-4353-bba0-2791420df3fe",
+    "address": "/data/cityscapes/leftImg8bit/train",
+    "database_name": "Cityscapes",
+    "terminal_type": "camera",
+    "feature_tag": "sem-seg, inst-seg",
+    "gps": {
+      "lat": 51.0,
+      "lon": 10.0,
+      "alt": 200.0
+    },
+    "srs_period": "2013-2016",
+    "aging_factor": 0.75,
+    "presinr": 29.8,
+    "data_shape": {
+      "H": 1024,
+      "W": 2048,
+      "C": 3,
+      "N": 2975
+    },
+    "split": "train",
+    "license": "custom (research)",
+    "num_classes": 35,
+    "annotation_fmt": "Cityscapes",
+    "created_at": "2026-02-22T14:06:11+00:00",
+    "updated_at": "2026-02-22T14:06:11+00:00",
+    "tags": [
+      "autonomous-driving",
+      "segmentation",
+      "urban"
+    ],
+    "notes": "High-resolution urban street scenes collected in 50 cities."
+  },
+  "f867c63c-2e09-4d42-884a-83372b45a881": {
+    "id": "f867c63c-2e09-4d42-884a-83372b45a881",
+    "address": "/data/kitti/object/training",
+    "database_name": "KITTI Object",
+    "terminal_type": "LiDAR+camera",
+    "feature_tag": "det-3d, depth",
+    "gps": {
+      "lat": 49.0,
+      "lon": 8.4,
+      "alt": 115.0
+    },
+    "srs_period": "2011-2013",
+    "aging_factor": 0.7,
+    "presinr": 27.5,
+    "data_shape": {
+      "H": 375,
+      "W": 1242,
+      "C": 3,
+      "N": 7481
+    },
+    "split": "train",
+    "license": "CC-BY-NC-SA-3.0",
+    "num_classes": 8,
+    "annotation_fmt": "KITTI",
+    "created_at": "2026-02-22T14:06:11+00:00",
+    "updated_at": "2026-02-22T14:06:11+00:00",
+    "tags": [
+      "autonomous-driving",
+      "LiDAR",
+      "3D-detection"
+    ],
+    "notes": "Velodyne 64-beam LiDAR + stereo camera; 7 object categories."
+  },
+  "d738b6cd-5c06-49b1-9fab-a3c67cc352ea": {
+    "id": "d738b6cd-5c06-49b1-9fab-a3c67cc352ea",
+    "address": "s3://openimages-v7/train",
+    "database_name": "Open Images V7",
+    "terminal_type": "camera",
+    "feature_tag": "cls, det, seg, rel",
+    "gps": {
+      "lat": 0.0,
+      "lon": 0.0,
+      "alt": 0.0
+    },
+    "srs_period": "2016-2022",
+    "aging_factor": 0.92,
+    "presinr": 33.1,
+    "data_shape": {
+      "H": -1,
+      "W": -1,
+      "C": 3,
+      "N": 1743042
+    },
+    "split": "train",
+    "license": "CC-BY-4.0",
+    "num_classes": 600,
+    "annotation_fmt": "OpenImages",
+    "created_at": "2026-02-22T14:06:11+00:00",
+    "updated_at": "2026-02-22T14:06:11+00:00",
+    "tags": [
+      "benchmark",
+      "large-scale",
+      "detection",
+      "relation"
+    ],
+    "notes": "~9M images; 600 categories with bounding boxes, 350 with segments."
+  },
+  "85398f3e-fcb1-4adb-8833-af17aba6462b": {
+    "id": "85398f3e-fcb1-4adb-8833-af17aba6462b",
+    "address": "/data/nuScenes/v1.0-trainval",
+    "database_name": "nuScenes",
+    "terminal_type": "LiDAR+camera+radar",
+    "feature_tag": "det-3d, tracking, prediction",
+    "gps": {
+      "lat": 1.28,
+      "lon": 103.83,
+      "alt": 15.0
+    },
+    "srs_period": "2018-2019",
+    "aging_factor": 0.85,
+    "presinr": 30.2,
+    "data_shape": {
+      "H": 900,
+      "W": 1600,
+      "C": 3,
+      "N": 28130
+    },
+    "split": "train",
+    "license": "CC-BY-NC-SA-4.0",
+    "num_classes": 23,
+    "annotation_fmt": "nuScenes",
+    "created_at": "2026-02-22T14:06:11+00:00",
+    "updated_at": "2026-02-22T14:06:11+00:00",
+    "tags": [
+      "autonomous-driving",
+      "multi-modal",
+      "radar",
+      "LiDAR"
+    ],
+    "notes": "1000 scenes, 6 cameras, 1 LiDAR, 5 radars; Singapore & Boston."
+  },
+  "d4559895-9ba4-4a2e-8d99-dcc16625bafd": {
+    "id": "d4559895-9ba4-4a2e-8d99-dcc16625bafd",
+    "address": "gs://waymo-open-dataset-v-1-4-1/individual_files/training",
+    "database_name": "Waymo Open Dataset",
+    "terminal_type": "LiDAR+camera",
+    "feature_tag": "det-3d, seg-3d, tracking",
+    "gps": {
+      "lat": 37.4,
+      "lon": -122.1,
+      "alt": 10.0
+    },
+    "srs_period": "2019-2023",
+    "aging_factor": 0.95,
+    "presinr": 35.6,
+    "data_shape": {
+      "H": 886,
+      "W": 1920,
+      "C": 3,
+      "N": 798
+    },
+    "split": "train",
+    "license": "Waymo Dataset License",
+    "num_classes": 4,
+    "annotation_fmt": "tfrecord",
+    "created_at": "2026-02-22T14:06:11+00:00",
+    "updated_at": "2026-02-22T14:06:11+00:00",
+    "tags": [
+      "autonomous-driving",
+      "LiDAR",
+      "large-scale",
+      "high-res"
+    ],
+    "notes": "5 cameras, 5 LiDARs; 1150 segments at 10 Hz; Bay Area & Phoenix."
+  },
+  "a998ab51-b259-424a-904c-3fc7d195def0": {
+    "id": "a998ab51-b259-424a-904c-3fc7d195def0",
+    "address": "/data/shapenet/ShapeNetCore.v2",
+    "database_name": "ShapeNet Core v2",
+    "terminal_type": "synthetic-3D",
+    "feature_tag": "cls-3d, part-seg",
+    "gps": {
+      "lat": 0.0,
+      "lon": 0.0,
+      "alt": 0.0
+    },
+    "srs_period": "2015",
+    "aging_factor": 0.72,
+    "presinr": null,
+    "data_shape": {
+      "H": -1,
+      "W": -1,
+      "C": -1,
+      "N": 51300
+    },
+    "split": "all",
+    "license": "custom (research)",
+    "num_classes": 55,
+    "annotation_fmt": "OBJ/ShapeNet",
+    "created_at": "2026-02-22T14:06:11+00:00",
+    "updated_at": "2026-02-22T14:06:11+00:00",
+    "tags": [
+      "3D",
+      "point-cloud",
+      "mesh",
+      "synthetic"
+    ],
+    "notes": "3D CAD models in 55 common object categories."
+  }
+}
